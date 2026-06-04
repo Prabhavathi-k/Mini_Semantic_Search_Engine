@@ -1,5 +1,10 @@
 # Mini Semantic Search Engine using FAISS
 
+## Open in Google Colab
+
+[Open Notebook in Colab](https://colab.research.google.com/github/Prabhavathi-k/Mini_Semantic_Search_Engine/blob/main/Mini_Semantic_Search_Engine.ipynb)
+
+
 ## Project Overview
 
 This project demonstrates how to build a mini semantic search engine using Sentence Transformers and FAISS. The system converts text into vector embeddings, stores them in a FAISS index, and retrieves the most semantically similar sentences for a given user query.
